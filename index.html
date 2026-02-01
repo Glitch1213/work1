@@ -1,11 +1,207 @@
-<!DOCTYPE html>
-<html lang="en">
+ <!DOCTYPE html>
+<html lang="zh-CN">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>taylor  Swift</title>
+     <style>
+          
+        .body{
+           
+            margin: 0 auto;
+            max-width: 1200px;
+            
+            
+        }
+   
+        .video{
+           width:calc(100%-4px);
+         
+           height: 370px;
+           object-fit: cover;
+           margin:  0 auto;
+           margin-top: 20px !important;
+           display: block;
+           box-sizing: border-box;
+        }
+    </style>
+   
+    <style>
+      
+        .img-box {
+            position: relative;
+            width: 700px; 
+            height: 300px; 
+            cursor: pointer;
+            overflow: hidden;
+        }
+        
+        .img-box img {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: opacity 0.3s ease; 
+        }
+        
+        .hover-img {
+            opacity: 0;
+        }
+       
+        .link-btn {
+            position: absolute;
+            top: 70%;  
+            left: 50%;
+            transform: translateX(-50%);
+            padding: 8px 24px;
+            background: #668f83; 
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 14px;
+            cursor: pointer;
+            opacity: 0; 
+            transition: opacity 0.2s ease 0.1s; 
+            z-index: 10; 
+            text-decoration: none; 
+        }
+        
+        .img-box:hover .default-img {
+            opacity: 0;
+        }
+        .img-box:hover .hover-img,
+        .img-box:hover .link-btn {
+            opacity: 1;
+        }
+    </style>
+     <style>
+        
+        .album-grid {
+            display: grid;
+            justify-content: center;
+          
+            grid-template-columns: repeat(3, 1fr);
+          
+            gap: 20px;
+           
+            width: calc(100%-4px);
+           
+            margin: 0 auto;
+        }
+        
+        
+    </style>
+   
 </head>
 <body>
-    <h1>我在学git</h1>
+   
+    <div class="video"></div>
+      <video src="./taylor/debut/scofabm.mp4"loop muted autoplay> </video>
+    </div>
+    <div class="album-grid">
+      
+</head>
+<body>
+  
+    <div class="album-grid">
+   
+    <div class="img-box">
+        
+        <img src="./taylor/debut/logo-Taylor-Swift.png" alt="默认图" class="default-img">
+        
+        <img src="./taylor/debut/210dccb3b4372ba2cfe1b5dcef0ac374.jpg" alt="悬停图" class="hover-img">
+        
+        <a href="C:\Users\20909\Desktop\新建文件夹\2.1\index1.html" class="link-btn" target="_blank">visit this era</a >
+    </div>
+    <div class="img-box">
+       
+        <img src="./taylor/fearless/logo-Fearless.png" alt="默认图" class="default-img">
+      
+        <img src="./taylor/fearless/72d6348700959631f8a95d6a6fbaf146.jpg" alt="悬停图" class="hover-img">
+       
+        <a href="C:\Users\20909\Desktop\新建文件夹\2.1\index2.html" class="link-btn" target="_blank">visit this era</a >
+    </div>
+     <div class="img-box">
+       
+        <img src="./taylor/speak now/logo-Speak-Now.png" alt="默认图" class="default-img">
+      
+        <img src="./taylor/speak now/71118f1749ba81cafc8b113dea44c191.jpg" alt="悬停图" class="hover-img">
+       
+        <a href="C:\Users\20909\Desktop\新建文件夹\2.1\index3.html" class="link-btn" target="_blank">visit this era</a >
+    </div>
+     <div class="img-box">
+       
+        <img src="./taylor/red/logo-Red.png" alt="默认图" class="default-img">
+      
+        <img src="./taylor/red/0d3dbfdf6ab8aa4cab1d35ef8c490bb8.jpg" alt="悬停图" class="hover-img">
+       
+        <a href="C:\Users\20909\Desktop\新建文件夹\2.1\index4.html" class="link-btn" target="_blank">visit this era</a >
+    </div>
+     <div class="img-box">
+       
+        <img src="./taylor/1989/logo-1989.png" alt="默认图" class="default-img">
+      
+        <img src="./taylor/1989/e0d63570bdec83600c8890a5f3966e45.jpg" alt="悬停图" class="hover-img">
+       
+        <a href="C:\Users\20909\Desktop\新建文件夹\2.1\index5.html" class="link-btn" target="_blank">visit this era</a >
+    </div>
+     <div class="img-box">
+       
+        <img src="./taylor/reputation/logo-Reputation.png" alt="默认图" class="default-img">
+      
+        <img src="./taylor/reputation/920709a0856d83f738f7f13a50592d38.jpg" alt="悬停图" class="hover-img">
+       
+        <a href="C:\Users\20909\Desktop\新建文件夹\2.1\index6.html" class="link-btn" target="_blank">visit this era</a >
+    </div>
+     <div class="img-box">
+       
+        <img src="./taylor/lover/logo-Lover.png" alt="默认图" class="default-img">
+      
+        <img src="./taylor/lover/b3f034c1c2f8a2904941ec23a2c82690.jpg" alt="悬停图" class="hover-img">
+       
+        <a href="C:\Users\20909\Desktop\新建文件夹\2.1\index7.html" class="link-btn" target="_blank">visit this era</a >
+    </div>
+     <div class="img-box">
+       
+        <img src="./taylor/folklore/logo-Folkore.png" alt="默认图" class="default-img">
+      
+        <img src="./taylor/folklore/1e7420d861b5b786a4c09edb9544b7b0.jpg" alt="悬停图" class="hover-img">
+       
+        <a href="C:\Users\20909\Desktop\新建文件夹\2.1\index8.html" class="link-btn" target="_blank">visit this era</a >
+    </div>
+     <div class="img-box">
+       
+        <img src="./taylor/evermore/logo-Evermore.png" alt="默认图" class="default-img">
+      
+        <img src="./taylor/evermore/e8307791d651936c062e672e9959f735.jpg" alt="悬停图" class="hover-img">
+       
+        <a href="C:\Users\20909\Desktop\新建文件夹\2.1\index9.html" class="link-btn" target="_blank">visit this era</a >
+    </div>
+     <div class="img-box">
+       
+        <img src="./taylor/midnights/logo-Midnights.png" alt="默认图" class="default-img">
+      
+        <img src="./taylor/midnights/57b6c1557d8e8a398c7a4cd7aed90454.jpg" alt="悬停图" class="hover-img">
+       
+        <a href="C:\Users\20909\Desktop\新建文件夹\2.1\index10.html" class="link-btn" target="_blank">visit this era</a >
+    </div>
+     <div class="img-box">
+       
+        <img src="./taylor/ttpd/logo-TTPD.png" alt="默认图" class="default-img">
+      
+        <img src="./taylor/ttpd/ca855f635b7783b2b854f107cf9bfd6d.jpg" alt="悬停图" class="hover-img">
+       
+        <a href="C:\Users\20909\Desktop\新建文件夹\2.1\index11.html" class="link-btn" target="_blank">visit this era</a >
+    </div>
+     <div class="img-box">
+       
+        <img src="./taylor/showgirl/logo-tloas-1.png" alt="默认图" class="default-img">
+      
+        <img src="./taylor/showgirl/3fdd70fa8a1043db5c0759a716925776.jpg" alt="悬停图" class="hover-img">
+       
+        <a href="C:\Users\20909\Desktop\新建文件夹\2.1\index12.html" class="link-btn" target="_blank">visit this era</a >
+    </div>
+</div>
 </body>
 </html>
